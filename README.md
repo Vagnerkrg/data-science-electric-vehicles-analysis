@@ -33,40 +33,47 @@ Construir uma análise completa sobre veículos elétricos utilizando boas prát
 ---
 
 # 🏗️ Estrutura Inicial Criada
+
+A arquitetura inicial do projeto foi organizada seguindo boas práticas de projetos de Data Science:
+
+```text
 data-science-electric-vehicles-analysis/
 
 │
 ├── data/
-│ ├── raw/
-│ │ └── Dados originais
-│ │
-│ └── processed/
-│ └── Dados tratados
+│   ├── raw/
+│   │   └── Dados originais do dataset
+│   │
+│   └── processed/
+│       └── Dados tratados e preparados
 │
 ├── notebooks/
-│ │
-│ ├── 01_data_exploration.ipynb
-│ ├── 02_data_preparation.ipynb
-│ └── 03_machine_learning.ipynb
+│   │
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_data_preparation.ipynb
+│   └── 03_machine_learning.ipynb
 │
 ├── src/
-│ │
-│ ├── data_processing.py
-│ ├── exploratory_analysis.py
-│ └── modeling.py
+│   │
+│   ├── data_processing.py
+│   ├── exploratory_analysis.py
+│   └── modeling.py
 │
 ├── reports/
-│ └── figures/
-│ └── Visualizações e resultados
+│   │
+│   └── figures/
+│       └── Gráficos e visualizações geradas
 │
 ├── models/
-│ └── Modelos treinados futuramente
+│   └── Modelos treinados futuramente
 │
 ├── requirements.txt
 │
 ├── README.md
 │
 └── .gitignore
+
+```
 
 
 ---
