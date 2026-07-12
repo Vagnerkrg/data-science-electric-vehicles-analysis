@@ -1,8 +1,10 @@
 # 🚗 Data Science Electric Vehicles Analysis
 
-## Data Science Project — Electric Vehicles Market Analysis
+## Electric Vehicles Market Analysis Platform
 
-Projeto desenvolvido como parte da formação de **Data Science da Alura**, com objetivo de aplicar conceitos de análise exploratória, tratamento de dados, visualização e posteriormente modelos de Machine Learning utilizando um conjunto de dados relacionado ao mercado de veículos elétricos.
+Projeto de **Data Science aplicado ao mercado de veículos elétricos**, desenvolvido como parte da evolução prática da formação em **Data Science da Alura**.
+
+O objetivo é analisar um conjunto de dados relacionado ao mercado de veículos elétricos, aplicando conceitos de exploração, tratamento de dados, visualização e posteriormente modelos de Machine Learning.
 
 ---
 
@@ -10,37 +12,39 @@ Projeto desenvolvido como parte da formação de **Data Science da Alura**, com 
 
 ## Versão
 
-`v0.1.0 - Project Foundation`
+`v0.2.0 - Project Structure Upgrade`
 
 ## Status
 
-🟡 Em preparação da estrutura inicial
+🟡 Estrutura inicial preparada para desenvolvimento da análise de dados
 
 ---
 
 # 🎯 Objetivo do Projeto
 
-Construir uma análise completa sobre veículos elétricos utilizando boas práticas de Data Science:
+Construir uma análise completa utilizando boas práticas de Data Science:
 
-- exploração dos dados;
-- limpeza e preparação;
-- análise estatística;
-- visualização de informações relevantes;
-- identificação de padrões;
-- construção de modelos preditivos;
-- geração de insights.
+* entendimento do conjunto de dados;
+* limpeza e preparação dos dados;
+* análise exploratória (EDA);
+* criação de visualizações;
+* identificação de padrões;
+* geração de insights;
+* desenvolvimento de modelos preditivos;
+* avaliação de resultados.
 
 ---
 
-# 🏗️ Estrutura Inicial Criada
+# 🏗️ Estrutura do Projeto
 
-A arquitetura inicial do projeto foi organizada seguindo boas práticas de projetos de Data Science:
+A organização inicial segue uma estrutura voltada para projetos profissionais de Data Science:
 
 ```text
 data-science-electric-vehicles-analysis/
 
 │
 ├── data/
+│   │
 │   ├── raw/
 │   │   └── Dados originais do dataset
 │   │
@@ -52,12 +56,6 @@ data-science-electric-vehicles-analysis/
 │   ├── 01_data_exploration.ipynb
 │   ├── 02_data_preparation.ipynb
 │   └── 03_machine_learning.ipynb
-│
-├── src/
-│   │
-│   ├── data_processing.py
-│   ├── exploratory_analysis.py
-│   └── modeling.py
 │
 ├── reports/
 │   │
@@ -72,59 +70,53 @@ data-science-electric-vehicles-analysis/
 ├── README.md
 │
 └── .gitignore
-
 ```
-
 
 ---
 
-# 🐍 Ambiente de Desenvolvimento
+# 🧰 Ambiente de Desenvolvimento
 
-## Python
-
+## Linguagem
 
 Python 3.12.3
 
-
 ## Ambiente Virtual
 
-
+```text
 venv
+```
 
+## Principais Bibliotecas
 
-## Bibliotecas instaladas
+* pandas
+* numpy
+* matplotlib
+* seaborn
+* scikit-learn
+* jupyter
 
-Principais dependências:
+Dependências controladas através de:
 
-- pandas
-- numpy
-- matplotlib
-- seaborn
-- scikit-learn
-- jupyter
-
-Arquivo de controle:
-
-
+```text
 requirements.txt
-
+```
 
 ---
 
-# 🔬 Pipeline Planejado
+# 🔬 Pipeline de Desenvolvimento
 
 ## 1. Data Understanding
 
 Objetivos:
 
-- conhecer o dataset;
-- entender variáveis;
-- identificar problemas de qualidade;
-- realizar estatísticas iniciais.
+* carregar e compreender o dataset;
+* analisar estrutura das informações;
+* identificar variáveis;
+* avaliar qualidade dos dados.
 
 Status:
 
-⬜ Não iniciado
+🟡 Planejado
 
 ---
 
@@ -132,14 +124,14 @@ Status:
 
 Objetivos:
 
-- tratamento de valores ausentes;
-- ajustes de tipos;
-- criação de novas variáveis;
-- preparação para análise.
+* tratar valores ausentes;
+* corrigir inconsistências;
+* ajustar tipos de dados;
+* preparar dados para análise.
 
 Status:
 
-⬜ Não iniciado
+🟡 Planejado
 
 ---
 
@@ -147,14 +139,15 @@ Status:
 
 Objetivos:
 
-- análise estatística;
-- correlações;
-- distribuição dos dados;
-- visualizações.
+* realizar análises estatísticas;
+* entender distribuições;
+* identificar padrões;
+* criar visualizações;
+* gerar hipóteses.
 
 Status:
 
-⬜ Não iniciado
+🟡 Planejado
 
 ---
 
@@ -162,61 +155,71 @@ Status:
 
 Objetivos:
 
-- definir problema preditivo;
-- separar treino/teste;
-- criar modelos;
-- avaliar métricas.
+* definir problema preditivo;
+* preparar dados para treinamento;
+* criar modelos;
+* avaliar métricas;
+* comparar resultados.
 
 Status:
 
-⬜ Não iniciado
+🟡 Planejado
 
 ---
 
-# 📚 Contexto de Desenvolvimento
+# 📚 Metodologia
 
-Este projeto faz parte da evolução prática em Data Science, seguindo uma abordagem de:
+O projeto segue uma abordagem prática baseada em:
 
-
-Aprender conceito
-↓
+```text
+Aprender conceitos
+        ↓
 Aplicar em projeto real
-↓
+        ↓
 Validar resultados
-↓
+        ↓
 Documentar conhecimento
-
+        ↓
+Evoluir solução
+```
 
 ---
 
-# 🔄 Histórico
+# 🔄 Histórico de Versões
+
+## v0.2.0
+
+Atualização da documentação:
+
+✅ README reorganizado
+✅ Estrutura do projeto revisada
+✅ Arquitetura alinhada ao estado atual
+✅ Preparação para desenvolvimento da análise
 
 ## v0.1.0
 
-Inicialização do projeto:
+Inicialização:
 
-✅ Repositório criado  
-✅ Ambiente virtual configurado  
-✅ Dependências instaladas  
-✅ Estrutura profissional de pastas criada  
-✅ README inicial criado  
+✅ Repositório criado
+✅ Ambiente virtual configurado
+✅ Dependências instaladas
+✅ Estrutura inicial criada
 
 ---
 
 # 🚀 Próximos Passos
 
-Próxima etapa:
-
 1. adicionar dataset;
 2. iniciar notebook de exploração;
-3. realizar análise inicial;
+3. realizar análise inicial dos dados;
 4. documentar descobertas;
-5. evoluir pipeline de Machine Learning.
+5. criar pipeline de preparação;
+6. desenvolver modelos de Machine Learning.
 
 ---
 
 # 👤 Autor
 
-Vagner Ferreira
+**Vagner Ferreira**
 
 Data Science | Python | Machine Learning | IA Generativa
