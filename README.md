@@ -12,11 +12,21 @@ O objetivo é analisar um conjunto de dados relacionado ao mercado de veículos 
 
 ## Versão
 
-`v0.2.0 - Project Structure Upgrade`
+`v0.2.0`
 
 ## Status
 
-🟡 Estrutura inicial preparada para desenvolvimento da análise de dados
+🟢 Análise em desenvolvimento — exploração, tendências de mercado e modelagem em notebooks
+
+---
+
+# 📂 Estrutura
+
+| Notebook | Etapa |
+|---|---|
+| `notebooks/01_data_exploration.ipynb` | Exploração e tratamento dos dados |
+| `notebooks/02_market_trends.ipynb` | Tendências do mercado de veículos elétricos |
+| `notebooks/03_machine_learning.ipynb` | Modelagem com Machine Learning |
 
 ---
 
